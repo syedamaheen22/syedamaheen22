@@ -1,90 +1,136 @@
 ## 🔥 Motto
 
-<div align="center">
-
-### 🔥 Build it right. Break it first. 🔥
-
-*— Maheen Syed*
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&color=FF6B35&center=true&vCenter=true&width=700&duration=3000&pause=99999&lines=Build+it+right.+Break+it+first." alt="Motto" />
+  <br/>
+  <sub>— Maheen Syed <!-- TODO: replace with your preferred attribution --></sub>
+</p>
 
 ## 💬 Quote of the Month
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=7EB8F7&center=true&vCenter=true&width=750&duration=4000&pause=99999&lines=TODO%3A+add+your+quote+text+here" alt="Quote of the Month" />
+  <br/>
+  <sub>— TODO: add attribution</sub>
+</p>
 
-> Systems don't fail because they weren't smart enough — they fail because no one tested the edges.
-
-</div>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" />
+</p>
 
 ---
 
-# Hi, I'm Maheen Syed 👋
+<h1 align="center">Hi, I'm Maheen Syed 👋</h1>
 
-*SDET Engineer | Generative AI (RAG & Multi-Agent Systems) | Backend Development | Test Automation*
+<p align="center">
+  <em>SDET Engineer | Generative AI (RAG & Multi-Agent Systems) | Backend Development | Test Automation</em>
+</p>
 
-An SDET Engineer with ~4 years of experience building scalable automation frameworks for web and mobile, and hands-on backend development in NestJS and FastAPI. Currently deep into RAG pipelines, multi-agent orchestration, and knowledge-graph-driven reasoning — where quality engineering meets applied AI.
-
-I enjoy turning fuzzy, ambiguous problems into reliable, production-ready systems — whether that's an automation framework catching regressions before users do, or an AI agent that can actually explain *why* it reached a conclusion.
+<p align="center">
+  An SDET Engineer with ~4 years of experience building scalable automation frameworks for web and mobile, and hands-on backend development in NestJS and FastAPI.
+  <br/>
+  Currently deep into RAG pipelines, multi-agent orchestration, and knowledge-graph-driven reasoning — where quality engineering meets applied AI.
+</p>
 
 ---
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/maheen-syed-3060341b8)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedamaheen22)
-[![Medium](https://img.shields.io/badge/MEDIUM-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@maheensyed)
+<p align="center">
+  <a href="https://linkedin.com/in/maheen-syed-3060341b8"><img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/syedamaheen22"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://medium.com/@maheensyed"><img src="https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+</p>
 
 ---
 
 ## 💻 Tech Stack
 
-**Languages & Backend**
+**Languages**
 
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![NestJS](https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</p>
 
-**Test Automation**
+**Backend**
 
-![Playwright](https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![WebdriverIO](https://img.shields.io/badge/WEBDRIVERIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
-![Appium](https://img.shields.io/badge/APPIUM-662D91?style=for-the-badge&logo=appium&logoColor=white)
-![Cucumber](https://img.shields.io/badge/CUCUMBER-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
-![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/NestJS-E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/FastAPI-005571.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
-**AI / GenAI**
+**Testing & QA**
 
-![RAG](https://img.shields.io/badge/RAG-4B32C3?style=for-the-badge&logo=OpenAI&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20AGENTS-000000?style=for-the-badge&logo=OpenAI&logoColor=white)
-![Qdrant](https://img.shields.io/badge/QDRANT-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![Azure](https://img.shields.io/badge/AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/WebdriverIO-EA5906.svg?style=for-the-badge&logo=webdriverio&logoColor=white" alt="WebdriverIO" />
+  <img src="https://img.shields.io/badge/Appium-662D91.svg?style=for-the-badge&logo=appium&logoColor=white" alt="Appium" />
+  <img src="https://img.shields.io/badge/Cucumber-23D96C.svg?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-**Tools**
+<p align="center">
+  <img src="https://img.shields.io/badge/qTest-007ACC.svg?style=for-the-badge&logoColor=white" alt="qTest" />
+  <img src="https://img.shields.io/badge/JMeter-D22128.svg?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="JMeter" />
+  <img src="https://img.shields.io/badge/BrowserStack-2D2D2D.svg?style=for-the-badge&logoColor=white" alt="BrowserStack" />
+  <img src="https://img.shields.io/badge/Sauce%20Labs-2D2D2D.svg?style=for-the-badge&logoColor=white" alt="Sauce Labs" />
+</p>
 
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+**AI & GenAI**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG-4B32C3.svg?style=for-the-badge&logo=OpenAI&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI%20Agents-000000.svg?style=for-the-badge&logo=OpenAI&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C.svg?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Ollama-000000.svg?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000.svg?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Claude-CC785C.svg?style=for-the-badge&logoColor=white" alt="Claude" />
+</p>
+
+**DevOps & Cloud**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure-0072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Grafana-F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Argos-2D2D2D.svg?style=for-the-badge&logoColor=white" alt="Argos" />
+</p>
+
+**Tools & Collaboration**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/NPM-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
+  <img src="https://img.shields.io/badge/JIRA-0052CC.svg?style=for-the-badge&logo=jira&logoColor=white" alt="JIRA" />
+  <img src="https://img.shields.io/badge/Linear-5E6AD2.svg?style=for-the-badge&logo=linear&logoColor=white" alt="Linear" />
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=syedamaheen22&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
 
-![Maheen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=syedamaheen22&show_icons=true&theme=tokyonight&count_private=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=syedamaheen22&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=syedamaheen22&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
-
-- **Copilot Incident Investigation Agent** — Hybrid retrieval + multi-agent reasoning + knowledge graph analysis for automated incident RCA
-- **Mini Scientific Research Analyst Platform** — Multi-hop retrieval across arXiv, PubMed, Semantic Scholar with BM25 + vector reranking
-- **LinkedIn Content Curator Agent** — Planner-driven multi-agent pipeline (FastAPI + Streamlit) with parallel tool execution
-- **Preference-Aware Travel RAG Assistant** — Grounded, citation-backed RAG assistant with strict metadata filtering and quality judging
-
-*(Add links to each repo once pushed!)*
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=syedamaheen22&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+</p>
