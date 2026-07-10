@@ -9,7 +9,7 @@
 ## 💬 Quote of the Month
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=7EB8F7&center=true&vCenter=true&width=750&duration=4000&pause=99999&lines=Systems+don%27t+fail+because+they+weren%27t+smart+enough+%E2%80%94+they+fail+because+no+one+tested+the+edges." alt="Quote of the Month" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&color=7EB8F7&center=true&vCenter=true&width=1100&duration=4000&pause=99999&lines=Systems+don%27t+fail+because+they+weren%27t+smart+enough+%E2%80%94+they+fail+because+no+one+tested+the+edges." alt="Quote of the Month" />
   <br/>
   <sub>— Maheen Syed</sub>
 </p>
