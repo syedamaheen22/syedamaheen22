@@ -3,15 +3,15 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&color=FF6B35&center=true&vCenter=true&width=700&duration=3000&pause=99999&lines=Build+it+right.+Break+it+first." alt="Motto" />
   <br/>
-  <sub>— Maheen Syed <!-- TODO: replace with your preferred attribution --></sub>
+  <sub>— Maheen Syed</sub>
 </p>
 
 ## 💬 Quote of the Month
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=7EB8F7&center=true&vCenter=true&width=750&duration=4000&pause=99999&lines=TODO%3A+add+your+quote+text+here" alt="Quote of the Month" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=7EB8F7&center=true&vCenter=true&width=750&duration=4000&pause=99999&lines=Systems+don%27t+fail+because+they+weren%27t+smart+enough+%E2%80%94+they+fail+because+no+one+tested+the+edges." alt="Quote of the Month" />
   <br/>
-  <sub>— Systems don't fail because they weren't smart enough — they fail because no one tested the edges.</sub>
+  <sub>— Maheen Syed</sub>
 </p>
 
 <p align="center">
@@ -30,6 +30,8 @@
   An SDET Engineer with ~4 years of experience building scalable automation frameworks for web and mobile, and hands-on backend development in NestJS and FastAPI.
   <br/>
   Currently deep into RAG pipelines, multi-agent orchestration, and knowledge-graph-driven reasoning — where quality engineering meets applied AI.
+  <br/>
+  I enjoy turning fuzzy, ambiguous problems into reliable, production-ready systems — whether that's an automation framework catching regressions before users do, or an AI agent that can actually explain why it reached a conclusion.
 </p>
 
 ---
