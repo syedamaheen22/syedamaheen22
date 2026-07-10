@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&color=7EB8F7&center=true&vCenter=true&width=750&duration=4000&pause=99999&lines=TODO%3A+add+your+quote+text+here" alt="Quote of the Month" />
   <br/>
-  <sub>— TODO: add attribution</sub>
+  <sub>— Systems don't fail because they weren't smart enough — they fail because no one tested the edges.</sub>
 </p>
 
 <p align="center">
